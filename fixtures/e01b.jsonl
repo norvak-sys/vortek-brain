@@ -1,0 +1,19 @@
+{"op":"hello","id":1}
+{"op":"capabilities","id":2}
+{"op":"telemetry","id":3}
+{"op":"ask","id":4,"text":"JARVIS, wie geht es Master gerade?"}
+{"op":"ask","id":5,"text":"Wie warm ist meine Grafikkarte?"}
+{"op":"ask","id":6,"text":"Wie viel Arbeitsspeicher ist gerade belegt?"}
+{"op":"ask","id":7,"text":"Arbeitet meine Kühlung normal?"}
+{"op":"ask","id":8,"text":"Welche Systemdaten stehen dir momentan zur Verfügung?"}
+{"op":"ask","id":9,"text":"Welche Informationen fehlen dir?"}
+{"op":"mode","id":10,"mode":"GAMING"}
+{"op":"ask","id":11,"text":"In welchem Betriebsmodus befindest du dich?"}
+{"op":"ask","id":12,"text":"Starte powershell"}
+{"op":"mode","id":13,"mode":"ONLINE"}
+{"op":"ask","id":14,"text":"GPU","external":true}
+{"op":"cancel","id":15,"target":999}
+{"op":"status","id":16}
+{"op":"mode","id":17,"mode":"OFFLINE"}
+{"op":"ask","id":18,"text":"Erzähl mir eine Geschichte."}
+{"op":"mode","id":19,"mode":"ECO"}
