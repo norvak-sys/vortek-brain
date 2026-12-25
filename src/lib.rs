@@ -1,0 +1,17 @@
+pub mod awareness;
+pub mod context;
+pub mod conversation;
+pub mod core;
+pub mod diagnostics;
+pub mod foundation;
+pub mod grounding;
+pub mod inquiry;
+pub mod online;
+pub mod permissions;
+pub mod privacy;
+pub mod projects;
+pub mod prompts;
+pub mod providers;
+pub mod telemetry;
+mod tools;
+mod verify;
